@@ -1,0 +1,113 @@
+
+@font-face {
+    font-family: "kalufira";
+    src: url(./fonts/Kalufira.otf);
+}
+
+h1{
+    font-family: "kalufira";
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1px;
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.titulo-principal{
+    font-family: "kalufira";
+    font-size: 70px;
+    color: rgb(75, 74, 73);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1px;
+}
+
+body{
+    background-color: grey;
+    color: white;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: burlywood;
+    font-family: "games"; 
+    margin-top: 15px;
+}
+
+footer{
+    margin-top: 550px;
+    margin-left: 750px;
+}
+
+a:hover{
+    background-color: rgb(53, 56, 55);
+    padding: 4px 8px;
+    margin-right: 16px;
+    border-radius: 8px;
+}
+
+@font-face {
+    font-family: "games";
+    src: url(./fonts/04B_30__.TTF);
+}
+
+h1{
+    color:rgb(75, 74, 73);
+}
+
+.mapa iframe{
+    width: 300px;
+    height: 300px;
+    border: solid 1px white;
+    border-radius: 8px;
+    margin-left: 640px;
+}
+
+
+address{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+}
+
+.video iframe{
+    width: 300px;
+    height: 300px;
+    border: solid 1px white;
+    border-radius: 8px;
+    margin-left: 640px;
+}
+
+
+.hardware-componentes{
+    width: 200px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.imagem{
+    background-color: white;
+    width: 500px;
+    padding-left: 90px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    margin: auto;
+}
